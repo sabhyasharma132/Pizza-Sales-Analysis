@@ -1,5 +1,3 @@
-# Pizza-Sales-Analysis
-Pizza Sales Analysis using MySQL
 # 🍕 Pizza Sales Analysis Using MySQL
 
 ## 📌 Project Overview
