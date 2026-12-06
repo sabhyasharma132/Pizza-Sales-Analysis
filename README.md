@@ -52,5 +52,5 @@ The main objective is to extract meaningful business insights from pizza sales d
 
 Aspiring Data Analyst
 
-Skills: SQL | Excel | Tableau | Power BI | Python
+Skills: SQL
 
